@@ -15,12 +15,18 @@ Peer Review: ?
 We acknowledge that our team has reviewed this report and we agree to the approach we are all taking.
 
 **Planning Documentation**
+* 
 
 **Design Documentation**
+*
 
 **Install Instructions:**
+* Clone the repository from the github listed above and extract the code. With that code, it is a matter of uploading the files into the hosting site's file management system.
+
+For the database, the DDL
 
 **General Technical Approach:**
+*
 
 **Key Technical Design Decisions:**
 

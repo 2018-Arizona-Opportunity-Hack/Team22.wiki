@@ -1,0 +1,52 @@
+Non-Profit Data Solution: Team 22
+===
+Topic:	Hack-a-Thon 2018
+Date:	10/20/2018 – 10/21/2018
+Revision: Version 0.1
+Team:	1. Ramon Leon (Joe)
+	2. 
+	3.	
+	4.	
+===
+User Story / Hours worked / Hours left:
+
+
+===
+GIT URL: https://github.com/2018-Arizona-Opportunity-Hack/Team22.git
+Loom URL:
+Peer Review: ?
+We acknowledge that our team has reviewed this report and we agree to the approach we are all taking.
+===
+Planning Documentation
+
+Design Documentation
+
+Install Instructions:
+
+General Technical Approach:
+
+Key Technical Design Decisions:
+
+Known Issues:
+
+Risks:
+
+ER Diagram:
+
+DDL Scripts:
+
+Sitemap Diagram: 
+
+Current Sitemap:
+
+Projected Sitemap:
+
+User Interface Diagrams:
+
+Class Diagrams:
+
+Service API Design:
+
+Security Design:
+
+Other Documentation:

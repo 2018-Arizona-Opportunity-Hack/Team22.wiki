@@ -9,8 +9,9 @@ To provide non-profits an easier way to record large inputs of data for data ana
 1. Data is not all in one place.
 2. Data is not transferable from one application to another application.
 3. Data must be manually inputted from paper entry - some clients still want to use paper or there may not be wifi.
-4. Creating analytics or statistics must be done manually instead of automatically
+4. Creating analytics or statistics must be done manually instead of automatically. 
 5. Data is not easily organized. 
+6. Need a way to show impact. 
 
 ## Solution
 Create a web application that does the following (Goals):
@@ -22,7 +23,7 @@ Create a web application that does the following (Goals):
 
 ## Technologies used:
 - ShinyApp for analytics
-- 000webhost for web domain/ file manager
+- hostinger for web domain/ file manager
 - mySQL + PHP Admin for database
 
 ## Team delegation:

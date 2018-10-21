@@ -39,8 +39,10 @@ For the database, the DDL scrip includes all the tables and some sample data tha
 
 **DDL Scripts:**
 [DDL SCRIPT](https://github.com/2018-Arizona-Opportunity-Hack/Team22/wiki/DDL)
+
 **Sitemap Diagram:**
 ![Site Map](https://github.com/2018-Arizona-Opportunity-Hack/Team22/blob/master/images/SiteMap.png)
+
 **User Interface Diagrams:**
 
 **Class Diagrams:**

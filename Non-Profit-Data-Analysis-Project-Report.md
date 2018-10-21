@@ -1,4 +1,4 @@
-Non-Profit Data Solution: Team 22
+# Non-Profit Data Solution: Team 22 # 
 ===
 Topic:	Hack-a-Thon 2018
 Date:	10/20/2018 – 10/21/2018
@@ -17,36 +17,36 @@ Loom URL:
 Peer Review: ?
 We acknowledge that our team has reviewed this report and we agree to the approach we are all taking.
 ===
-Planning Documentation
+**Planning Documentation**
 
-Design Documentation
+**Design Documentation**
 
-Install Instructions:
+**Install Instructions:**
 
-General Technical Approach:
+**General Technical Approach:**
 
-Key Technical Design Decisions:
+**Key Technical Design Decisions:**
 
-Known Issues:
+**Known Issues:**
 
-Risks:
+**Risks:**
 
-ER Diagram:
+**ER Diagram:**
 
-DDL Scripts:
+**DDL Scripts:**
 
-Sitemap Diagram: 
+**Sitemap Diagram: **
 
-Current Sitemap:
+**Current Sitemap:**
 
-Projected Sitemap:
+**Projected Sitemap:**
 
-User Interface Diagrams:
+**User Interface Diagrams:**
 
-Class Diagrams:
+**Class Diagrams:**
 
-Service API Design:
+**Service API Design:**
 
-Security Design:
+**Security Design:**
 
-Other Documentation:
+**Other Documentation:**

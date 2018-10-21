@@ -23,10 +23,10 @@ We acknowledge that our team has reviewed this report and we agree to the approa
 **Install Instructions:**
 * Clone the repository from the github listed above and extract the code. With that code, it is a matter of uploading the files into the hosting site's file management system.
 
-For the database, the DDL scrip includes all the tables and some sample data that is ready to upload. To create the tables, go into the SQL editor or database schema and copy the file's contents into the SQL query and execute.
+*For the database, the DDL scrip includes all the tables and some sample data that is ready to upload. To create the tables, go into the SQL editor or database schema and copy the file's contents into the SQL query and execute.
 
 **General Technical Approach:**
-*
+*Website is hosted on Hostinger, and was created by Bootstrap. Database is crated with PHPmyAdmin and mySQL.
 
 **Key Technical Design Decisions:**
 
@@ -44,10 +44,6 @@ For the database, the DDL scrip includes all the tables and some sample data tha
 ![Site Map](https://github.com/2018-Arizona-Opportunity-Hack/Team22/blob/master/images/SiteMap.png)
 
 **User Interface Diagrams:**
-
-**Class Diagrams:**
-
-**Service API Design:**
 
 **Security Design:**
 

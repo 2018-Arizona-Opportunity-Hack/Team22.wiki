@@ -33,12 +33,6 @@ We acknowledge that our team has reviewed this report and we agree to the approa
 **Key Technical Design Decisions:**
 * SHINY proved to be very useful since it could take information from the database and generate reports or present the data in a way that is desirable to the client.
 
-**Known Issues:**
-
-**Risks:**
-
-**ER Diagram:**
-
 **DDL Scripts:**
 [DDL SCRIPT](https://github.com/2018-Arizona-Opportunity-Hack/Team22/wiki/DDL)
 **Sitemap Diagram:**
@@ -46,12 +40,7 @@ We acknowledge that our team has reviewed this report and we agree to the approa
 ![sitemap](https://raw.githubusercontent.com/2018-Arizona-Opportunity-Hack/Team22/f5442b092d667f18f70c77b9e4aec290009d3ca0/images/SiteMap.png) 
 **User Interface Diagrams:**
 
-**Class Diagrams:**
-
-**Service API Design:**
-
 **Security Design:**
-
 * Implemented website login with password verification. 
 #### Consideration 
 

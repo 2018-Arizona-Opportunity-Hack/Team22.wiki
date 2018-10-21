@@ -23,7 +23,7 @@ We acknowledge that our team has reviewed this report and we agree to the approa
 **Install Instructions:**
 * Clone the repository from the github listed above and extract the code. With that code, it is a matter of uploading the files into the hosting site's file management system.
 
-For the database, the DDL
+For the database, the DDL scrip includes all the tables and some sample data that is ready to upload. To create the tables, go into the SQL editor or database schema and copy the file's contents into the SQL query and execute.
 
 **General Technical Approach:**
 *
@@ -32,6 +32,7 @@ For the database, the DDL
 
 **Known Issues:**
 
+
 **Risks:**
 
 **ER Diagram:**
@@ -39,8 +40,7 @@ For the database, the DDL
 **DDL Scripts:**
 [DDL SCRIPT](https://github.com/2018-Arizona-Opportunity-Hack/Team22/wiki/DDL)
 **Sitemap Diagram:**
-
-![sitemap](https://raw.githubusercontent.com/2018-Arizona-Opportunity-Hack/Team22/f5442b092d667f18f70c77b9e4aec290009d3ca0/images/SiteMap.png) 
+![Site Map](https://github.com/2018-Arizona-Opportunity-Hack/Team22/blob/master/images/SiteMap.png)
 **User Interface Diagrams:**
 
 **Class Diagrams:**
@@ -48,10 +48,5 @@ For the database, the DDL
 **Service API Design:**
 
 **Security Design:**
-
-#### Implemented 
-
-Website login with password verification. 
-#### Consideration 
 
 **Other Documentation:**

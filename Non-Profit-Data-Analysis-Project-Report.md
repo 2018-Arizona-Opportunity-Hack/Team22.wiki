@@ -34,6 +34,10 @@ We acknowledge that our team has reviewed this report and we agree to the approa
 **Key Technical Design Decisions:**
 *SPRING was considered, however it was abandoned due to a lack of understanding. Instead, we decided to design the website from scratch.
 
+*SHINY was heavily used due to its ability to pull information from a database and create a bar graph based on the data held. It can also talk the information from the surveys and generate a report.
+
+
+
 **Known Issues:**
 
 

@@ -40,10 +40,6 @@ For the database, the DDL
 
 **Sitemap Diagram:**
 
-**Current Sitemap:**
-
-**Projected Sitemap:**
-
 **User Interface Diagrams:**
 
 **Class Diagrams:**

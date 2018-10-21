@@ -29,6 +29,7 @@ We acknowledge that our team has reviewed this report and we agree to the approa
 *Website is hosted on Hostinger, and was created by Bootstrap. Database is crated with PHPmyAdmin and mySQL.
 
 **Key Technical Design Decisions:**
+*SPRING was considered, however it was abandoned due to a lack of understanding. Instead, we decided to design the website from scratch.
 
 **Known Issues:**
 

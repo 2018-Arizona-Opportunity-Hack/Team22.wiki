@@ -10,8 +10,11 @@ Team:	1. Ramon Leon (Joe)
 User Story / Hours worked / Hours left:
 
 GIT URL: https://github.com/2018-Arizona-Opportunity-Hack/Team22.git
+
 Loom URL:
+
 Peer Review: ?
+
 We acknowledge that our team has reviewed this report and we agree to the approach we are all taking.
 
 **Planning Documentation**

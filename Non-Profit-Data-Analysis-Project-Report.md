@@ -40,6 +40,7 @@ For the database, the DDL
 [DDL SCRIPT](https://github.com/2018-Arizona-Opportunity-Hack/Team22/wiki/DDL)
 **Sitemap Diagram:**
 
+![sitemap](https://raw.githubusercontent.com/2018-Arizona-Opportunity-Hack/Team22/f5442b092d667f18f70c77b9e4aec290009d3ca0/images/SiteMap.png) 
 **User Interface Diagrams:**
 
 **Class Diagrams:**
@@ -47,5 +48,10 @@ For the database, the DDL
 **Service API Design:**
 
 **Security Design:**
+
+#### Implemented 
+
+Website login with password verification. 
+#### Consideration 
 
 **Other Documentation:**

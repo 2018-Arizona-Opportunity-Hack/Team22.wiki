@@ -37,7 +37,7 @@ For the database, the DDL
 **ER Diagram:**
 
 **DDL Scripts:**
-
+[DDL SCRIPT](https://github.com/2018-Arizona-Opportunity-Hack/Team22/wiki/DDL)
 **Sitemap Diagram:**
 
 **User Interface Diagrams:**

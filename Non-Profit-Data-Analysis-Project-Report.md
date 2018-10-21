@@ -10,8 +10,11 @@ Team:	1. Ramon Leon (Joe)
 User Story / Hours worked / Hours left:
 
 GIT URL: https://github.com/2018-Arizona-Opportunity-Hack/Team22.git
+
 Loom URL:
+
 Peer Review: ?
+
 We acknowledge that our team has reviewed this report and we agree to the approach we are all taking.
 
 **Planning Documentation**
@@ -25,10 +28,10 @@ We acknowledge that our team has reviewed this report and we agree to the approa
 
 
 **General Technical Approach:**
-*We started out thinking that we could use SPRING for a frame work, but it proved to be too hard to implement with our limited knowledge. Instead, we decided to work from scratch and used Bootstrap to create our webpages.
+* We started out thinking that we could use SPRING for a frame work, but it proved to be too hard to implement with our limited knowledge. Instead, we decided to work from scratch and used Bootstrap to create our webpages.
 
 **Key Technical Design Decisions:**
-*SHINY proved to be very useful since it could take information from the database and generate reports or present the data in a way that is desirable to the client.
+* SHINY proved to be very useful since it could take information from the database and generate reports or present the data in a way that is desirable to the client.
 
 **Known Issues:**
 
